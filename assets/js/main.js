@@ -215,7 +215,7 @@ if (typeof document !== "undefined") (function () {
     if (mail) mail.addEventListener("click", function () {
       if (!form.reportValidity()) return;
       var subject = "Project enquiry from " + form.elements.name.value.trim();
-      location.href = "mailto:haumarstudio@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(read());
+      location.href = "mailto:info.haumdio@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(read());
     });
   }
 })();
